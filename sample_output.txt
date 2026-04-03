@@ -1,0 +1,20 @@
+Sample output of task.py:
+
+{
+  "guideline_procedure": "27447",
+  "icd10_codes": [
+    "M17.0",
+    "M17.10",
+    "M17.11",
+    "M17.12",
+    "M17.2-M17.9"
+  ],
+  "referenced_cpt_codes": [
+    "97110",
+    "97140",
+    "20610",
+    "20611"
+  ],
+  "auth_required": true,
+  "auth_details": "Prior authorization is required for all commercial plans. Medicare Advantage plans require notification within 48 hours of scheduled procedure."       
+}
